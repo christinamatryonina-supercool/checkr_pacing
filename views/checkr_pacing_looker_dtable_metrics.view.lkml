@@ -1,5 +1,4 @@
 # =============================================================================
-
 # Metric layer for the Search dashboards (Looker port of the Data Studio
 # "Search Template" report).
 #
@@ -171,7 +170,7 @@ view: +checkr_pacing_looker_dtable {
     label: "% Δ Vs Previous Period"
     type: number
     sql: (${impressions_current_period} - ${impressions_previous_period})
-      / NULLIF(${impressions_previous_period}, 0) ;;
+         / NULLIF(${impressions_previous_period}, 0) ;;
     value_format_name: percent_1
   }
 
@@ -205,7 +204,7 @@ view: +checkr_pacing_looker_dtable {
     label: "% Δ Vs Previous Period"
     type: number
     sql: (${clicks_current_period} - ${clicks_previous_period})
-      / NULLIF(${clicks_previous_period}, 0) ;;
+         / NULLIF(${clicks_previous_period}, 0) ;;
     value_format_name: percent_1
   }
 
@@ -243,7 +242,7 @@ view: +checkr_pacing_looker_dtable {
     label: "% Δ Vs Previous Period"
     type: number
     sql: (${cost_current_period} - ${cost_previous_period})
-      / NULLIF(${cost_previous_period}, 0) ;;
+         / NULLIF(${cost_previous_period}, 0) ;;
     value_format_name: percent_1
   }
 
@@ -283,7 +282,7 @@ view: +checkr_pacing_looker_dtable {
     description: "Mixes conversion definitions across publishers – filter Conversion Type or Publisher for cross-channel comparisons."
     type: number
     sql: (${conversions_current_period} - ${conversions_previous_period})
-      / NULLIF(${conversions_previous_period}, 0) ;;
+         / NULLIF(${conversions_previous_period}, 0) ;;
     value_format_name: percent_1
   }
 
@@ -317,7 +316,7 @@ view: +checkr_pacing_looker_dtable {
     label: "% Δ Vs Previous Period"
     type: number
     sql: (${ctr_current_period} - ${ctr_previous_period})
-      / NULLIF(${ctr_previous_period}, 0) ;;
+         / NULLIF(${ctr_previous_period}, 0) ;;
     value_format_name: percent_1
   }
 
@@ -370,7 +369,7 @@ view: +checkr_pacing_looker_dtable {
     label: "% Δ Vs Previous Period"
     type: number
     sql: (${cpa_current_period} - ${cpa_previous_period})
-      / NULLIF(${cpa_previous_period}, 0) ;;
+         / NULLIF(${cpa_previous_period}, 0) ;;
     value_format_name: percent_1
   }
 
