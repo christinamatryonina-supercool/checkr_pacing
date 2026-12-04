@@ -4,3 +4,9 @@ include: "/views/*.view.lkml"                # include all views in the views/ f
 include: "/dashboards/*.dashboard.lookml"    # LookML dashboards copied from the search dashboard template
 
 explore: checkr_pacing_looker_dtable {}
+
+# Budget input sheet; standalone, no joins.
+explore: checkr_budget_pacing {
+  label: "Budget Pacing – Checkr"
+  description: "Checkr budgets by period and segment, from the budget input sheet."
+}
