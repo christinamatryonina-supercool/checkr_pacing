@@ -4485,7 +4485,7 @@ export class MediaDeepDiveCheckrApp extends DataApp {
           <textarea rows="2" placeholder="Ask a question about spend, conversions, CPA, impression share…" .value=${this.draft}
             @input=${(e) => { this.draft = e.target.value; }}
             @keydown=${(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); this.ask(this.draft); } }}></textarea>
-          <button type="submit" ?disabled=${this.chatBusy || !this.draft.trim()}>Send</button>
+          <button type="button" @click=${() => this.ask(this.draft)} ?disabled=${this.chatBusy || !this.draft.trim()}>Send</button>
         </form>
         <div class="ss-chat-log">
           ${this.chat.length ? nothing : html`
